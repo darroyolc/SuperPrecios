@@ -1693,7 +1693,8 @@
     "last_price": 539.4,
     "reference_price": 539.4,
     "was_under_100": false,
-    "was_big_discount": false
+    "was_big_discount": false,
+    "was_under_threshold": false
   },
   "lfr7294o2b": {
     "name": "Lavadora de libre instalación Serie 7000 ProSteam® de 9.0 kg\nLFR7294O2B\n914501548",
