@@ -1056,7 +1056,7 @@
   },
   {
     "url": "https://www.aeg.com.es/kitchen/cooling/refrigerators/free-standing-refrigerator/ork7m391ew/",
-    "name": "Frigorífico 1 puerta de libre instalación de 1860 mm\nORK7M391EW\n923421383",
+    "name": "Frigorífico 1 puerta de libre instalación de 1860 mm ORK7M391EW",
     "sku": "ork7m391ew"
   },
   {
@@ -1156,7 +1156,7 @@
   },
   {
     "url": "https://www.aeg.com.es/kitchen/cooling/fridge-freezers/built-in-fridge-freezer/osc7g181es/",
-    "name": "Frigorífico combi de integración Serie 7000 de 177,2 cm\nOSC7G181ES\n925501341",
+    "name": "Frigorífico combi de integración Serie 7000 de 177,2 cm OSC7G181ES",
     "sku": "osc7g181es"
   },
   {
@@ -1608,5 +1608,20 @@
     "url": "https://www.aeg.com.es/laundry/laundry/washing-machines/front-loader-washing-machine/lfa6i8272a/",
     "name": "Lavadora de libre instalación Serie 6000 ProSense® de 8.0 kg\nLFA6I8272A\n914913614",
     "sku": "lfa6i8272a"
+  },
+  {
+    "url": "https://www.aeg.com.es/kitchen/cooking/hobs/induction-hob/i64kv301cb/",
+    "name": "Placa de inducción Serie 5000 Induction de 60 cm\nI64KV301CB\n949492832",
+    "sku": "i64kv301cb"
+  },
+  {
+    "url": "https://www.aeg.com.es/kitchen/cooking/hobs/induction-hob/v84iib10fb/",
+    "name": "Placa de inducción Serie 7000 Sense de 80 cm\nV84IIB10FB\n949598254",
+    "sku": "v84iib10fb"
+  },
+  {
+    "url": "https://www.aeg.com.es/laundry/laundry/washing-machines/front-loader-washing-machine/lfr7324l4o/",
+    "name": "Lavadora de libre instalación Serie 7000 ProSteam® UniversalDose de 12.0 kg\nLFR7324L4O\n914505130",
+    "sku": "lfr7324l4o"
   }
 ]
