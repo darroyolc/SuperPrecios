@@ -252,7 +252,7 @@
     "was_big_discount": false
   },
   "tk8nk721b": {
-    "name": "Horno compacto 8000 MealAssist con Display CookSmart Touch 4,3 '', con WiFi\nTK8NK721B\n944005080",
+    "name": "Horno compacto Serie 8000 MealAssist CombiQuick con Display CookSmart Touch 4,3 '', con WiFi\nTK8NK721B\n944005080",
     "last_price": 584.35,
     "reference_price": 899.0,
     "was_under_threshold": false,
@@ -1378,7 +1378,7 @@
     "reference_price": 549.0,
     "was_under_threshold": false,
     "was_big_discount": false,
-    "stock_in": false
+    "stock_in": true
   },
   "dpe4941m": {
     "name": "Campana extractora extraíble Serie 5000 Extractor de 90 cm\nDPE4941M\n942022113",
@@ -1451,7 +1451,7 @@
     "was_big_discount": false
   },
   "tm7nk721b": {
-    "name": "Horno compacto Serie 7000 MealAssist con Display CookSmart Touch 4,3 '', con WiFi\nTM7NK721B\n944005065",
+    "name": "Horno compacto Serie 7000 con Display CookSmart Touch 4,3 '', con WiFi\nTM7NK721B\n944005065",
     "last_price": 479.4,
     "reference_price": 799.0,
     "was_under_threshold": false,
