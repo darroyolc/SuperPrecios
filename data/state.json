@@ -1352,7 +1352,7 @@
     "was_big_discount": false
   },
   "gv77d61sb": {
-    "name": "Campana de diseño vertical Serie 7000 SilenceTech de 60 cm GV77D61SB",
+    "name": "Campana de diseño vertical Serie 7000 SilenceTech de 60 cm\nGV77D61SB\n942051513",
     "last_price": 395.4,
     "reference_price": 659.0,
     "was_under_threshold": false,
@@ -2073,6 +2073,13 @@
     "name": "Frigorífico 1 puerta de libre instalación de 1850 mm\nORK6P361DW\n923421638",
     "last_price": 699.3,
     "reference_price": 999.0,
+    "was_under_threshold": false,
+    "was_big_discount": false
+  },
+  "oag6p271dv": {
+    "name": "Congelador vertical de libre instalación de 1850 mm\nOAG6P271DV\n922717391",
+    "last_price": 797.3,
+    "reference_price": 797.3,
     "was_under_threshold": false,
     "was_big_discount": false
   }
