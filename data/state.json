@@ -1359,11 +1359,12 @@
     "was_big_discount": false
   },
   "gv77d61st": {
-    "name": "Campana de diseño vertical Serie 7000 SilenceTech de 60 cm",
+    "name": "Campana de diseño vertical Serie 7000 SilenceTech de 60 cm\nGV77D61ST\n942051521",
     "last_price": 554.25,
     "reference_price": 739.0,
     "was_under_100": false,
-    "was_big_discount": false
+    "was_big_discount": false,
+    "was_under_threshold": false
   },
   "dgb2531m": {
     "name": "Campana extractora integrada Serie 3000 Extractor de 52 cm\nDGB2531M\n942022066",
