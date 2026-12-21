@@ -1634,7 +1634,7 @@
     "was_big_discount": false
   },
   "to63iv00ib": {
-    "name": "Placa de inducción Serie 6000 Induction de 60 cm\nTO63IV00IB\n949598549",
+    "name": "Placa de inducción Serie 6000 Induction de 60 cm TO63IV00IB",
     "last_price": 369.85,
     "reference_price": 569.0,
     "was_under_threshold": false,
@@ -2081,6 +2081,13 @@
     "name": "Congelador vertical de libre instalación de 1850 mm\nOAG6P271DV\n922717391",
     "last_price": 854.25,
     "reference_price": 1139.0,
+    "was_under_threshold": false,
+    "was_big_discount": false
+  },
+  "tr719g2pb": {
+    "name": "Secadora con Bomba de Calor Serie 7000 SensiDry® de 9 kg\nTR719G2PB\n916900032",
+    "last_price": 664.3,
+    "reference_price": 949.0,
     "was_under_threshold": false,
     "was_big_discount": false
   }
