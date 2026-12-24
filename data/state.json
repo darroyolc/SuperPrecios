@@ -130,7 +130,8 @@
     "last_price": 591.75,
     "reference_price": 789.0,
     "was_under_100": false,
-    "was_big_discount": false
+    "was_big_discount": false,
+    "was_under_threshold": false
   },
   "lfr7314o4v": {
     "name": "Lavadoras de 10kg",
@@ -207,7 +208,8 @@
     "last_price": 319.2,
     "reference_price": 399.0,
     "was_under_100": false,
-    "was_big_discount": false
+    "was_big_discount": false,
+    "was_under_threshold": false
   },
   "cib6646abm2": {
     "name": "Cocina de inducción AEG CIB6646ABM de 596 mm\nCIB6646ABM\n940003161",
@@ -228,7 +230,8 @@
     "last_price": 659.4,
     "reference_price": 1099.0,
     "was_under_100": false,
-    "was_big_discount": false
+    "was_big_discount": false,
+    "was_under_threshold": false
   },
   "gu5pb43fpm": {
     "name": "Horno multifunción Serie 5000 SurroundCook con EXPlore\nGU5PB43FPM\n949288089",
@@ -634,7 +637,8 @@
     "last_price": 499.0,
     "reference_price": 759.0,
     "was_under_100": false,
-    "was_big_discount": false
+    "was_big_discount": false,
+    "was_under_threshold": false
   },
   "lfr7394v4b": {
     "name": "Lavadora de libre instalación Serie 7000 ProSteam® de 9.0 kg\nLFR7394V4B\n914501536",
@@ -718,7 +722,8 @@
     "last_price": 779.35,
     "reference_price": 1199.0,
     "was_under_100": false,
-    "was_big_discount": false
+    "was_big_discount": false,
+    "was_under_threshold": false
   },
   "lwr9816o1c": {
     "name": "Lavadora secadora de libre instalación Serie 9000 AbsoluteCare® de 10.0 kg\nLWR9816O1C\n914610729",
@@ -1167,7 +1172,8 @@
     "last_price": 426.3,
     "reference_price": 609.0,
     "was_under_100": false,
-    "was_big_discount": false
+    "was_big_discount": false,
+    "was_under_threshold": false
   },
   "gb67d91hl": {
     "name": "Campana extractora decorativa Serie 6000 Hob2Hood de 90 cm\nGB67D91HL\n942022786",
@@ -2088,6 +2094,13 @@
     "name": "Secadora con Bomba de Calor Serie 7000 SensiDry® de 9 kg\nTR719G2PB\n916900032",
     "last_price": 664.3,
     "reference_price": 949.0,
+    "was_under_threshold": false,
+    "was_big_discount": false
+  },
+  "lfa6i8272a": {
+    "name": "Lavadora de libre instalación Serie 6000 ProSense® de 8.0 kg\nLFA6I8272A\n914913614",
+    "last_price": 419.3,
+    "reference_price": 599.0,
     "was_under_threshold": false,
     "was_big_discount": false
   }
